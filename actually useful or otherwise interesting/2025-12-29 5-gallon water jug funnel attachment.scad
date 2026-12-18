@@ -14,7 +14,7 @@ difference() {
     up(2+e) cyl(r=38, h=13, $fn=fn, anchor=TOP, rounding=2);
     down(0) cyl(r1=28, r2=27.5, h=5+e, $fn=fn, anchor=TOP);
     down(5) cyl(r1=27.5, r2=28, h=6, $fn=fn, anchor=TOP, rounding1=-1);
-    cyl(r=17.5, h=30, $fn=fn);
+    cyl(r=17.25, h=30, $fn=fn);
 }
 
 down(150)
